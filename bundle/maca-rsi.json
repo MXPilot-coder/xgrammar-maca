@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "outcome": "accepted",
+  "evaluation_sha256": "e1eba6f62fcec36d86392109ccd9e02590ab97ead10e139c73cbf27958e1cf10",
+  "reused_experience_ids": [
+    "9b1f5373da27bd9b187fc4617140875ef8aef2676d00de3c9b3cac4284f3f2ab:tcp-host-staging-integrity",
+    "transformers-maca-20261120:noninteractive-maca-runtime"
+  ],
+  "evaluated_checks": 4,
+  "lesson_keys": [
+    "xgrammar-mask-boundary",
+    "verified-regression-baseline"
+  ],
+  "origin": "remote_observation_and_acceptance"
+}

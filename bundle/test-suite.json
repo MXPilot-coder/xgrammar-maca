@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "source": {
+    "repository_url": "https://github.com/mlc-ai/xgrammar",
+    "commit": "840967751751d17b60a0db3f7d7f12758cbf15be",
+    "license": "Apache-2.0"
+  },
+  "evaluator": "evaluate_structured.py",
+  "result": "evaluation.json",
+  "command": "bash install-decode.sh.txt ./runtime xgrammar python\nMACA_HOME=/opt/maca MACA_PATH=/opt/maca HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 PYTHONPATH=\"$PWD/runtime\" python evaluate_structured.py --project xgrammar --model-dir ./model --out ./evaluation.json",
+  "fixtures": [
+    {
+      "type": "pinned model",
+      "path": "model-manifest.json"
+    },
+    {
+      "type": "fixed test inputs",
+      "path": "evaluate_structured.py"
+    }
+  ],
+  "cases": [
+    {
+      "id": "route_enum",
+      "en": "Generate a JSON object whose route is a permitted enum value.",
+      "zh": "生成 route 为允许枚举值的 JSON 对象。"
+    },
+    {
+      "id": "nested_object",
+      "en": "Generate an object with a nested boolean field.",
+      "zh": "生成含嵌套布尔字段的对象。"
+    },
+    {
+      "id": "count_schema",
+      "en": "Generate a JSON object with an integer from the fixed enum.",
+      "zh": "生成整数来自固定枚举的 JSON 对象。"
+    },
+    {
+      "id": "gpu_execution",
+      "en": "Verify that model weights are on C500 and GPU allocation is positive.",
+      "zh": "校验模型权重置于 C500 且显存分配为正。"
+    }
+  ]
+}

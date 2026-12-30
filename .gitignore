@@ -1,0 +1,11 @@
+*.pyc
+__pycache__/
+.venv/
+.env
+.env.*
+/bundle/upstream.tar.gz
+/bundle/patched-src/
+/bundle/model/
+/bundle/runtime/
+/bundle/trial/
+/bundle/replay/

@@ -1,0 +1,130 @@
+{
+  "schema_version": 1,
+  "run_id": "ssh_87b0d7f8-eff2-4830-b905-239ece990332",
+  "source": {
+    "repository_url": "https://github.com/mlc-ai/xgrammar",
+    "commit": "840967751751d17b60a0db3f7d7f12758cbf15be",
+    "license": "Apache-2.0"
+  },
+  "evidence": {
+    "execution": "direct_ssh",
+    "status": "measured",
+    "outcome": "passed",
+    "device": "MetaX C500",
+    "maca_version": "3.3.0.15",
+    "framework_version": "2.8.0+metax3.3.0.2",
+    "recipe_sha256": "642cc25fd08af459a7ca1e2bd40e354263efc6e192b0dc1ab666d85d16590dce",
+    "checks_passed": 4
+  },
+  "files": [
+    {
+      "path": "migration.patch",
+      "kind": "source_diff",
+      "sha256": "60e4097a161b4f5d81ce52ac7537aaa0ba793dc135a3dfc45752d6f3d4a90519",
+      "size_bytes": 7930
+    },
+    {
+      "path": "self-review.json",
+      "kind": "report",
+      "sha256": "ed8186c5f6adfe131600746ccbda67c069f4da62117ad1db6034e5fe2101898c",
+      "size_bytes": 778
+    },
+    {
+      "path": "evaluation.json",
+      "kind": "correctness_report",
+      "sha256": "e1eba6f62fcec36d86392109ccd9e02590ab97ead10e139c73cbf27958e1cf10",
+      "size_bytes": 1465
+    },
+    {
+      "path": "REPORT.md",
+      "kind": "report",
+      "sha256": "5a312fb34ee29f9c265aeb5db64326d10b0ce6b0c4b98a1b9caf5c8dfb68aafc",
+      "size_bytes": 84
+    },
+    {
+      "path": "evaluate.py",
+      "kind": "source_code",
+      "sha256": "8854255ffe766f8a4945c30e0addef82515f4b8b006a609d1c0d160ca59756a6",
+      "size_bytes": 6591
+    },
+    {
+      "path": "LICENSE",
+      "kind": "license",
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "size_bytes": 11357
+    },
+    {
+      "path": "README.md",
+      "kind": "documentation",
+      "sha256": "35bb025282145d2d1b8bab07f4a046d6a32e42efdbe618408ea3c14f0719492d",
+      "size_bytes": 352
+    },
+    {
+      "path": "README.zh-CN.md",
+      "kind": "documentation",
+      "sha256": "556fe0488e333b7b22bf88a207599d0cfe470683919d6da373873184edb73d39",
+      "size_bytes": 372
+    },
+    {
+      "path": "EVALUATION.md",
+      "kind": "documentation",
+      "sha256": "7c3a5955bf6b8507e4afb2c1cd7585b24543d8a75600f9675d71d474c8dc2062",
+      "size_bytes": 1022
+    },
+    {
+      "path": "EVALUATION.zh-CN.md",
+      "kind": "documentation",
+      "sha256": "3c8becef988e0e3d9ae7c38967f04c42e90d7314d017f7bea66da4e0a87f0d5e",
+      "size_bytes": 942
+    },
+    {
+      "path": "test-suite.json",
+      "kind": "manifest",
+      "sha256": "06fdbe1d6e236be31b02e6f4d0ac609ebb38aa4ed647bdfbd4174cef486203a6",
+      "size_bytes": 1451
+    },
+    {
+      "path": "model-manifest.json",
+      "kind": "manifest",
+      "sha256": "e4ba6f57237be2ca5ba206dcd27218c498cdccc59b253e7ec5f977864960fa9d",
+      "size_bytes": 1123
+    },
+    {
+      "path": "download_model.py",
+      "kind": "source_code",
+      "sha256": "6dc6a97370fff27a3c01741c79d30c1342b82a249ae72d8ff97420ff8a9362a6",
+      "size_bytes": 1490
+    },
+    {
+      "path": "run_trial.py",
+      "kind": "source_code",
+      "sha256": "a865cc29eae1a7b3157e5909c20e1f09bc9e1e0e455705069cfd18412d5c2832",
+      "size_bytes": 6277
+    },
+    {
+      "path": "evaluate_structured.py",
+      "kind": "source_code",
+      "sha256": "337b622c5f3f4e6b81129b481d116593f83fcefc46d88be7a0f18f35ce46637b",
+      "size_bytes": 7613
+    },
+    {
+      "path": "install-decode.sh.txt",
+      "kind": "environment",
+      "sha256": "1fb29c56400c381123d6e8ae62e8460187aea6d5e89d0b667e094478fe437ea5",
+      "size_bytes": 1315
+    },
+    {
+      "path": "maca-experience.json",
+      "kind": "report",
+      "sha256": "ac9b3afc815a7e46c99b56d332e17c30a3465b1f114238b6abc1dd8b0f190460",
+      "size_bytes": 1449
+    },
+    {
+      "path": "maca-rsi.json",
+      "kind": "report",
+      "sha256": "24af09485a2fe5cf00588443c79d1116a47e133bb1b8b708fbe5d9c96484f73f",
+      "size_bytes": 499
+    }
+  ],
+  "manifest_sha256": "1db66613a75cf1a19e288338bcc0932f3662815684c87e5adf8c9bf0785bc550"
+}

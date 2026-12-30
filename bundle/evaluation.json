@@ -1,0 +1,47 @@
+{
+  "passed": true,
+  "checks": {
+    "route_enum": {
+      "passed": true,
+      "value": {
+        "route": "prefill"
+      }
+    },
+    "nested_object": {
+      "passed": true,
+      "value": {
+        "worker": {
+          "enabled": true
+        }
+      }
+    },
+    "count_schema": {
+      "passed": true,
+      "value": {
+        "count": 1
+      }
+    },
+    "gpu_execution": {
+      "passed": true,
+      "model_device": "cuda:0",
+      "allocated_bytes": 1265931776
+    }
+  },
+  "device": "MetaX C500",
+  "visible_vram_bytes": 68283269120,
+  "maca_version": "3.3.0.15",
+  "framework": "2.8.0+metax3.3.0.2",
+  "package_version": "0.1.27",
+  "grammar_runtime": "host_logits_mask",
+  "patch_sha256": "60e4097a161b4f5d81ce52ac7537aaa0ba793dc135a3dfc45752d6f3d4a90519",
+  "execution": "direct_ssh",
+  "sources": {
+    "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "evaluate_structured.py": "337b622c5f3f4e6b81129b481d116593f83fcefc46d88be7a0f18f35ce46637b",
+    "install-decode.sh.txt": "1fb29c56400c381123d6e8ae62e8460187aea6d5e89d0b667e094478fe437ea5",
+    "model-manifest.json": "e4ba6f57237be2ca5ba206dcd27218c498cdccc59b253e7ec5f977864960fa9d",
+    "download_model.py": "6dc6a97370fff27a3c01741c79d30c1342b82a249ae72d8ff97420ff8a9362a6",
+    "run_trial.py": "a865cc29eae1a7b3157e5909c20e1f09bc9e1e0e455705069cfd18412d5c2832",
+    "evaluate.py": "8854255ffe766f8a4945c30e0addef82515f4b8b006a609d1c0d160ca59756a6"
+  }
+}
